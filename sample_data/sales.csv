@@ -1,0 +1,7 @@
+OrderID,Region,Product,Sales,Profit
+101,North,Laptop,50000,8000
+102,South,Mouse,3000,500
+103,East,Monitor,15000,3000
+104,North,Keyboard,2000,300
+105,West,Laptop,60000,9000
+106,South,Monitor,20000,3500
